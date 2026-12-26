@@ -5,7 +5,7 @@
 <table>
 <tr>
 <td width="68%" valign="middle">
-<p><strong>AI/ML Engineer, focused on LLMs and AI security</strong></p>
+<p><strong>AI/ML engineering student, focused on LLMs and AI security</strong></p>
 <p>I build ML and LLM systems end to end, from data and training to backend and deployment. I like turning messy problems into systems that hold up in the real world, and part of my work focuses on the security side of AI: keeping agents and models hard to fool.</p>
 </td>
 <td width="32%" align="center" valign="middle">
