@@ -1,6 +1,6 @@
 <img src="assets/banner.png" width="100%" alt="Blue lilies on a black background">
 
-<h1 align="center"><img src="assets/header.png" width="100%" alt="Shraddha Jagtap: Between the prompt and the guardrail."></h1>
+<h1 align="center"><img src="assets/name-header.png" width="100%" alt="Shraddha Jagtap: Between the prompt and the guardrail."></h1>
 
 <table>
 <tr>
