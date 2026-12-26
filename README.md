@@ -1,6 +1,6 @@
 <img src="assets/banner.png" width="100%" alt="Blue lilies on a black background">
 
-<h1 align="center"><img src="assets/name-header.png" width="100%" alt="Shraddha Jagtap: Between the prompt and the guardrail."></h1>
+<p align="center"><img src="assets/name-dark.svg" width="800" alt="Shraddha Jagtap: Between the prompt and the guardrail."></p>
 
 <table>
 <tr>
@@ -113,4 +113,4 @@
 
 <br>
 
-<p align="center"><img src="assets/closing.png" width="100%" alt="And spring always returns"></p>
+<p align="center"><img src="assets/closing.svg" width="100%" alt="And spring always returns"></p>
