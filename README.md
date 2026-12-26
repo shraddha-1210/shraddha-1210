@@ -4,12 +4,12 @@
 
 <table>
 <tr>
-<td width="68%" valign="middle">
-<p><strong>AI/ML engineering student, focused on LLMs and AI security</strong></p>
+<td width="76%" valign="middle">
+<h3>AI/ML engineering student, focused on LLMs and AI security</h3>
 <p>I build ML and LLM systems end to end, from data and training to backend and deployment. I like turning messy problems into systems that hold up in the real world, and part of my work focuses on the security side of AI: keeping agents and models hard to fool.</p>
 </td>
-<td width="32%" align="center" valign="middle">
-<img src="assets/side.png" width="220" alt="">
+<td width="24%" align="center" valign="middle">
+<img src="assets/side.png" width="165" alt="">
 </td>
 </tr>
 </table>
